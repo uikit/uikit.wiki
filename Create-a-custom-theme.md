@@ -1,6 +1,6 @@
 Creating a custom theme is pretty ease. Just go to **src/themes** and clone for example the blank theme by renaming it to e.g. "my-theme". If you now run Grunt you'll find your compiled theme in dist/css/my-theme.css.
 
-**Note:** You can also use any other existing theme as a foundation for your new theme.
+**Notice:** You can also use any other existing theme as a foundation for your new theme.
 
 ### Make your theme accessible in the Customizer
 
@@ -23,4 +23,6 @@ and add your theme
 
         {"name": "My theme", "url": "../src/themes/my-theme/uikit.less", "config": "../src/themes/my-theme/customizer.json"}
     ]};
+
+
 Now your the should be selectable in the customizer.
