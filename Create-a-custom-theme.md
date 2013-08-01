@@ -17,7 +17,7 @@ and add your theme
     var customizer = {styles: [
         {"name": "Default", "url": "../src/less/uikit.less", "config": "../src/less/customizer.json"},
         {"name": "Gradient", "url": "../src/themes/gradient/uikit.less", "config": "../src/themes/gradient/customizer.json"},
-        {"name": "Almost Flat", "url": "../src/themes/almost-flat/uikit.less", "config": "../src/themes/almost-flat/customizer.json"}
+        {"name": "Almost Flat", "url": "../src/themes/almost-flat/uikit.less", "config": "../src/themes/almost-flat/customizer.json"},
         {"name": "My theme", "url": "../src/themes/my-theme/uikit.less", "config": "../src/themes/my-theme/customizer.json"}
     ]};
 
