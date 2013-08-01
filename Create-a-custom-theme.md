@@ -18,7 +18,9 @@ and add your theme
         {"name": "Default", "url": "../src/less/uikit.less", "config": "../src/less/customizer.json"},
         {"name": "Gradient", "url": "../src/themes/gradient/uikit.less", "config": "../src/themes/gradient/customizer.json"},
         {"name": "Almost Flat", "url": "../src/themes/almost-flat/uikit.less", "config": "../src/themes/almost-flat/customizer.json"},
+
+        // New theme:
+
         {"name": "My theme", "url": "../src/themes/my-theme/uikit.less", "config": "../src/themes/my-theme/customizer.json"}
     ]};
-
 Now your the should be selectable in the customizer.
