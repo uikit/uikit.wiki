@@ -25,4 +25,4 @@ and add your theme
     ]};
 
 
-Now your the should be selectable in the customizer.
+Now your theme should be selectable in the customizer.
