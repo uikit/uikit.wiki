@@ -1,0 +1,1 @@
+if you want to exclude icons to reduce size of `uikit-icons.min.js` - just delete unnessesary svg icon files from **uikit/src/images/icons**.
